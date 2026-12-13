@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="weft8-kit — The Loom's Weft-8 as a reusable kit — an auditable, step-limited rule engine you can drop into another app." width="100%">
+  <img src="assets/readme/card.svg" alt="weft8-kit: The Loom's Weft-8 as a reusable kit - an auditable, step-limited rule engine you can drop into another app." width="100%">
 </p>
 <!-- visual:end -->
 
