@@ -134,3 +134,10 @@ learn it once and you have learned all seven.
 ## Licence
 
 **PolyForm Noncommercial 1.0.0** · © 2026 Dr Sohil Momin. Free for any noncommercial purpose.
+
+## Tests
+
+```
+node test-node.js
+131 passed, 0 failed
+```
